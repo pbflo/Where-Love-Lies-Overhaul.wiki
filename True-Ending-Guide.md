@@ -21,7 +21,7 @@ The scene or one pokémon could be skipped
 
 3. Go (back) to the worker who lost his Union ID. He'll mention where he lost it (at a small fence near the water).
 4. From there, you head to the northeast, where you'll find a small fence. You'll find the union ID when interacting with the fence right next to the water (you can use your Itemfinder if the picture isn't enough).<br>
-[[/images/1_Pkmn1_2.bmp|Worker ID Spot]]<br>
+[[/images/1_Pkmn1_2.bmp|Worker ID Location]]<br>
 
 5. Once you've collected the Union ID, head back to the worker who offered you the pokemon. You will get to choose Scyther, Muk, or Donphan. It doesn't matter which one you choose.
 </details></li>
@@ -30,7 +30,7 @@ The scene or one pokémon could be skipped
   <summary><b>Time Capsule</b></summary>
 
 The Time Capsule can be obtained in Vitus's old mansion, but it can only be collected before you go to Tesla's apartment for the night. You will find the Time Capsule on a rock in the room where you encountered Beheeyem (the Itemfinder detects it).<br>
-[[/images/1_TimeCapsule.bmp|Worker ID Spot]]
+[[/images/1_TimeCapsule.bmp|Time Capsule Location]]
 </details></li>
 </ul>
 </details>
