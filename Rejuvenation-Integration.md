@@ -1,14 +1,17 @@
+### Installation
+1. Copy the content of "Rejuvenation Integration" into your Rejuvenation v13.5 folder & allow the files to be overwritten
+2. Simply start the game
+
 ### Content
+<details>
+  <summary>Riolu Gift</summary>
+
 To get the Riolu simply talk to the middle-left guy in the Central Building in GDC and choose "Password".<br>
 [[/images/Rejuv Integration.png|Changed NPC]]<br>
 If your completed Where Love Lies Save was detected you will not have to input the Password itself. But if you have deleted the save or something similar you can still enter the password.<br>
 ***Warning* if you have another mod installed, that overwrites the same map file, it will not work**
 
-### Installation
-1. Copy the content of "Rejuvenation Integration" into your Rejuvenation v13.5 folder & allow the files to be overwritten
-2. Simply start the game
-
-### How it Works
+## How it Works
 Rejuvenation already automatically detects whether a completed Where Love Lies save exists. I simply added a check for it and else display the password screen.<br>
 <br>
 Event Code:
@@ -101,3 +104,15 @@ List of Event Commands:
  :    : But you won't be able to get far unless...
 @>
 ```
+</details>
+
+<details>
+  <summary>Aelita Rift Updated</summary>
+
+The background for Aelita's Rift was clearly based on the old version of Sheridan, so I decided to update it.<br>
+
+[[/images/NewRift1.png|New Rift Design Outside]]<br>
+[[/images/NewRift2.png|New Rift Design Inside]]
+[[/images/NewRift3.png|New Rift Design Inside - Just Aelita's Room]]
+
+</details>

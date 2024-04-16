@@ -1,3 +1,5 @@
+## Where Love Lies
+
 ### Maps
 
 <details>
@@ -540,6 +542,48 @@ As far as I understand it was only checked if the files are in the directory and
   - Contains all scripts (including fixes)
 - **"System.rxdata"**
   - Added renamed/new variables/switches
+- **"Tilesets.rxdata"**
+  - Contains all meta information concerning the tilemaps
+</details>
+
+## Rejuvenation Integration
+
+### Maps
+
+<details>
+  <summary>Maps</summary>
+
+- **Map294 - Central Building**
+  - Edited event `(10|8)` for the reward check (password or auto)
+- **Map475 - Rift Isolated Dream**
+  - Updated to match `"Map7" (Sensei's House)` & `"Map424" (Sheridan Arena)`
+  - Updated events `(20|20), (21|20)` & `(18|54)` for different space
+</details>  
+
+### Images
+
+<details>
+  <summary>Pictures</summary>
+  
+- **"flashback_WWL1"**
+  - Updated to match `"Map2" (Gearen City)` from Where Love Lies
+- **"flashback_WLL4"**
+  - Updated to match `"Map54" (Sheridan Arena)` from Where Love Lies
+</details>
+
+<details>
+  <summary>Tilesets</summary>
+
+- **"Aelita_rift_2"**
+  - Copied from `"Aelita_rift"` from Rejuvenation
+  - Replaced tiles of house and rooms
+</details>
+  
+### Other
+
+<details>
+  <summary>Data</summary>
+
 - **"Tilesets.rxdata"**
   - Contains all meta information concerning the tilemaps
 </details>
